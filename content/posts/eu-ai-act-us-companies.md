@@ -96,3 +96,4 @@ The same fine tiers apply: up to 35 million euros or 7% for banned practices, an
 
 ### What changes on 2 December 2026?
 The grace period for marking AI-generated content ends for generative systems that were already on the EU market before 2 August 2026, and new bans on nudifier tools and AI-generated child abuse material start.
+
