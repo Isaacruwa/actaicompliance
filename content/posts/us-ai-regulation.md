@@ -22,7 +22,7 @@ The NIST AI Risk Management Framework is voluntary, but it is widely used as a p
 ## State laws worth knowing
 Not sure which apply to you? Try the [US AI law checker](/tools/us-ai-law-checker/).
 
-- **Colorado:** the original 2024 Colorado AI Act was repealed and replaced in 2026 by a narrower automated decision-making law, reported to take effect on 1 January 2027. The state attorney general is still working on rules, so verify the current status before you act.
+- **Colorado:** the original 2024 Colorado AI Act was repealed and replaced in 2026 by a narrower automated decision-making law, reported to take effect on 1 January 2027. The state attorney general adopted implementing rules on 19 November 2026, but their effective date depends on publication, so verify the current status before you act.
 - **California:** several AI-related laws and privacy-agency rules apply, including rules on automated decision-making technology and transparency duties for large frontier AI developers.
 - **Texas:** the Texas Responsible AI Governance Act took effect on 1 January 2026.
 - **New York City:** Local Law 144 requires bias audits and notices for automated employment decision tools.

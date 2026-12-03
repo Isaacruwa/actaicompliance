@@ -3,7 +3,7 @@ title: Which US state AI laws start on 1 January 2027?
 slug: us-state-ai-laws-1-january-2027
 region: United States
 date: 2026-11-13
-updated: 2026-11-13
+updated: 2026-12-03
 description: Colorado's rewritten AI law, California's automated decision-making rules and New York's RAISE Act all start on 1 January 2027. Here is who each one reaches and what to do before the new year.
 linkphrases: RAISE Act | Colorado ADMT law | CCPA ADMT rules
 ---
@@ -32,10 +32,10 @@ In 2024 Colorado passed the first broad US AI law, SB 24-205. After delays and h
 
 **Enforcement.** The Attorney General enforces it as a deceptive trade practice. There is no new private right of action. The Attorney General generally has to give a 60-day chance to fix a violation first, except for knowing or repeated ones. That cure period is set to end on 1 January 2030. Discrimination liability under the Colorado Anti-Discrimination Act still applies.
 
-**What is not settled yet.** The Attorney General is writing rules on the disclosure duties. Interim draft rules appeared on 6 October 2026 and the comment period closed on 26 October. As far as we can tell, the final rules had not been adopted when we wrote this, so check the Attorney General's site. A lawsuit by xAI against the state also includes a court order that may delay when enforcement can start. The legal start date is still 1 January 2027, but enforcement timing is less certain than that.
+**What changed in November.** The Attorney General adopted the implementing rules (4 CCR 904-6) on 19 November 2026. They are not in force yet: their effective date depends on when they are published in the Colorado Code of Regulations, and the earlier draft date of 1 January 2027 was dropped. The statutes themselves still start on 1 January 2027. As reported, the rules say a human review only counts if the reviewer had the time, authority and understanding to decide independently, and give 45 days for access and correction requests. A lawsuit by xAI against the state includes a court order that may delay when enforcement can start, so enforcement timing is less certain than the legal start date.
 
 ### Colorado's Chatbot Safety Act
-HB 26-1263 was signed on 29 May 2026 and also starts on 1 January 2027. It applies to operators of publicly accessible conversational AI, across industries. As summarised in a policy note from October, operators must tell users they are talking to AI, estimate user age, protect minors from sexually explicit output and unhealthy emotional dependence, keep suicide and self-harm protocols, and file annual reports with the Attorney General. Penalties of up to $20,000 per violation are reported under the Colorado Consumer Protection Act. A narrow chatbot limited to a few topics that cannot produce harmful content is reported to be exempt, so check the final text for your product.
+HB 26-1263 was signed on 29 May 2026 and also starts on 1 January 2027. It applies to operators of publicly accessible conversational AI, across industries. As summarised in a policy note from October, operators must tell users they are talking to AI, estimate user age, protect minors from sexually explicit output and unhealthy emotional dependence, keep suicide and self-harm protocols, and file annual reports with the Attorney General. The adopted rules say operators cannot use government ID as the only way to estimate a user's age, and the first annual reports are due on 1 July 2027. Penalties of up to $20,000 per violation are reported under the Colorado Consumer Protection Act. A narrow chatbot limited to a few topics that cannot produce harmful content is reported to be exempt, so check the final text for your product.
 
 ## California: the ADMT rules start on 1 January 2027
 California did not pass an AI act for this. Instead, its privacy agency (the CPPA) wrote rules under the California Consumer Privacy Act. They apply to businesses already covered by that law.
@@ -65,7 +65,7 @@ Several laws you may have heard about do not start in 2027. Texas's TRAIGA, Cali
 ## Who should act before 31 December
 1. **You use software to help decide on hiring, housing, credit, insurance, health care, education or public benefits, and have Colorado customers, applicants or employees.** Check whether the tool materially influences the decision, and plan the notice, the 30-day explanation and the human review process.
 2. **You are covered by the CCPA and use ADMT for significant decisions.** Work out whether a human reviewer can genuinely change the outcome. If not, plan the opt-out.
-3. **You run a public chatbot, especially one that minors can reach, with Colorado users.** Check the Chatbot Safety Act duties and the final rules.
+3. **You run a public chatbot, especially one that minors can reach, with Colorado users.** Check the Chatbot Safety Act duties and the adopted rules.
 4. **You train a very large frontier model.** Plan the framework, transparency report and incident process for New York.
 5. **You buy these tools from vendors.** Ask suppliers in writing what the tool does, what data it uses, and what documentation they will give you.
 
@@ -73,7 +73,7 @@ Several laws you may have heard about do not start in 2027. Texas's TRAIGA, Cali
 - List every system that helps decide something important about a person. Note which state each affected person lives in.
 - For each one, record whether the output is advisory or decisive, and whether a person can override it.
 - Draft the notice text and the adverse-outcome explanation template for Colorado.
-- Check whether the Colorado Attorney General has adopted final rules, and read them against your plan.
+- Read the Colorado Attorney General's adopted rules against your plan, and watch for the date they take effect.
 - Get vendor documentation in writing and update contracts to say who is responsible for what.
 - Re-read this plan in mid-December. The Colorado rules and the xAI case may have moved.
 

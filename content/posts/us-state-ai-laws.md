@@ -10,7 +10,7 @@ There is still no single US federal AI law, so the rules that bite are mostly st
 
 ## New AI laws that start on 1 January 2027
 Several state rules begin on the same day. If you only have time for one section, read this one.
-- **Colorado automated decision-making law (SB 26-189):** applies to consequential decisions made on or after 1 January 2027. The attorney general is still finalising the rules.
+- **Colorado automated decision-making law (SB 26-189):** applies to consequential decisions made on or after 1 January 2027. The attorney general adopted the implementing rules on 19 November 2026, but they are not yet in force.
 - **Colorado Chatbot Safety Act (HB 26-1263):** signed on 29 May 2026 and starts on 1 January 2027. It covers public chatbots, with protections for minors.
 - **California automated decision-making rules (CCPA):** compliance date of 1 January 2027, with risk-assessment duties phasing in through 2027.
 - **New York RAISE Act:** starts on 1 January 2027 for developers of very large frontier models.
