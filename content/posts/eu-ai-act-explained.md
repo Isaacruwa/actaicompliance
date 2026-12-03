@@ -3,7 +3,7 @@ title: EU AI Act explained: dates, risk tiers and who it applies to
 slug: eu-ai-act-explained
 region: European Union
 date: 2026-10-11
-updated: 2026-11-17
+updated: 2026-12-03
 eu: true
 description: A plain-English guide to the EU AI Act: who it applies to, the four risk tiers, the full timeline of dates after the 2026 AI Omnibus, fines, and what to do now.
 ---
@@ -14,6 +14,14 @@ The EU AI Act (Regulation (EU) 2024/1689) is the first broad, binding law for ar
 - **The high-risk rules were delayed, not cancelled.** After the 2026 AI Omnibus they apply from 2 December 2027 for Annex III systems and 2 August 2028 for AI built into regulated products.
 - **It reaches companies outside the EU** when their AI is placed on the EU market or its output is used in the EU.
 - **The next hard date is 2 December 2026.** See [what changes on 2 December 2026](/guides/eu-ai-act-2-december-2026-deadline/).
+
+## EU AI Act summary in five points
+The EU AI Act, also called the European AI Act or the EU Artificial Intelligence Act, can be summarised like this:
+1. **It sorts AI by risk.** Banned uses, high-risk systems, transparency-risk systems and minimal-risk AI each get different rules.
+2. **Providers carry most of the duties.** Deployers have lighter ones.
+3. **It reaches beyond the EU.** It applies when your AI is placed on the EU market or its output is used there. See [does the EU AI Act apply to US companies?](/guides/eu-ai-act-us-companies/)
+4. **It is phased in.** Bans and general-purpose AI rules already apply, and the high-risk rules now start in December 2027 and August 2028.
+5. **Fines are large.** Up to 35 million euros or 7% of turnover for banned practices.
 
 ## Who it applies to
 Not sure whether this covers you? Try the [seven-question EU AI Act checker](/tools/eu-ai-act-checker/).

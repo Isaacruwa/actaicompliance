@@ -3,11 +3,13 @@ title: EU AI Act, 2 December 2026: what changes and who it affects
 slug: eu-ai-act-2-december-2026-deadline
 region: European Union
 date: 2026-11-07
-updated: 2026-11-07
+updated: 2026-12-03
 eu: true
-description: Two EU AI Act deadlines land on 2 December 2026: the grace period for marking AI-generated content ends, and new bans on nudifier and child-abuse AI start. Here is who is affected.
+description: Two EU AI Act deadlines arrived on 2 December 2026: the grace period for marking AI-generated content ends, and new bans on nudifier and child-abuse AI start. Here is who is affected.
 ---
-2 December 2026 is the next hard date in the EU AI Act. Two things happen on that day: the extra time for older generative AI systems to mark their output runs out, and two new bans take effect. This guide explains both, who they reach, and what to look at before the date.
+2 December 2026 is the next hard date in the EU AI Act. Two things happen on that day: the extra time for older generative AI systems to mark their output runs out, and two new bans take effect. This guide explains both, who they reach, and what to check now.
+
+**Update, 3 December 2026:** the date has now passed. The grace period for marking AI-generated content has ended for older generative systems, and the two new bans are in force. Where this guide says "from 2 December", it now applies.
 
 ## Why this date exists
 The Digital Omnibus on AI, [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj), was published in the Official Journal on 24 July 2026 and entered into force on 27 July 2026. It changed several dates in the AI Act. The best-known change moved the high-risk rules to December 2027 and August 2028. The same law also created the two 2 December 2026 dates covered here.

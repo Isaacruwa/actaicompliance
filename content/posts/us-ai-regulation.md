@@ -1,15 +1,21 @@
 ---
-title: US AI regulation: federal rules, state laws and what to watch
+title: US AI regulation in 2026: federal law, state laws, what's next
 slug: us-ai-regulation
 region: United States
 date: 2026-10-11
-updated: 2026-11-03
-description: The US has no single federal AI law. This guide covers the federal picture, the state patchwork, and practical steps for companies operating across states.
+updated: 2026-12-03
+description: The US has no single federal AI law. Here is how American AI law works in 2026: federal agencies, the executive order, the state patchwork and the dates that start on 1 January 2027.
 ---
 The United States does not have one comprehensive AI law. Instead, companies face a mix of federal agency enforcement, executive actions that change with administrations, and a growing, fast-moving set of state laws.
 
+## The short answer: is there an American AI law?
+Not one federal statute. American artificial intelligence law in 2026 is a patchwork: existing federal laws enforced by agencies, executive actions, and state laws that increasingly start on 1 January 2027. For the dates that start then, see [which US state AI laws start on 1 January 2027](/guides/us-state-ai-laws-1-january-2027/).
+
 ## The federal picture
 Federal agencies apply laws that already exist. The FTC polices deceptive or unfair AI claims, the EEOC looks at discrimination in hiring tools, and financial regulators look at fair lending. Federal policy has also pushed back against some state AI laws. Reports say the federal government intervened in a legal challenge to Colorado's law, so state rules can change quickly.
+
+### Federal AI legislation
+Congress has not passed a comprehensive AI statute. Executive Order 14365 (11 December 2025) set up a Justice Department AI Litigation Task Force aimed at state AI laws, but an executive order cannot by itself cancel a state law. A House discussion draft called the Great American AI Act (released 4 June 2026) would block state laws on how AI models are developed for three years. As of our last check it was still a draft, so plan for state laws to apply and watch for changes.
 
 The NIST AI Risk Management Framework is voluntary, but it is widely used as a practical benchmark and is a sensible starting point for internal governance.
 
