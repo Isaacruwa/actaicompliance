@@ -49,4 +49,4 @@ Most businesses are not developers of the largest models, so these laws will not
 
 This is general information, not legal advice. Ask a qualified lawyer before you rely on any date or duty in this guide.
 
-Sources: reporting from the Associated Press as carried by 1News and NewsChannel 9 (27 and 21 December 2026), ABC News (27 December 2026) and KPBS (2 December 2026). Check them and the official texts for the latest.
+Sources: press reporting by 1News (27 December 2026), NewsChannel 9, ABC News (27 December 2026) and KPBS (2 December 2026). Check them and the official texts for the latest.
