@@ -3,7 +3,7 @@ title: US AI regulation in 2026: federal law, state laws, what's next
 slug: us-ai-regulation
 region: United States
 date: 2026-10-11
-updated: 2026-12-03
+updated: 2026-12-28
 description: The US has no single federal AI law. Here is how American AI law works in 2026: federal agencies, the executive order, the state patchwork and the dates that start on 1 January 2027.
 ---
 The United States does not have one comprehensive AI law. Instead, companies face a mix of federal agency enforcement, executive actions that change with administrations, and a growing, fast-moving set of state laws.
@@ -22,7 +22,7 @@ The NIST AI Risk Management Framework is voluntary, but it is widely used as a p
 ## State laws worth knowing
 Not sure which apply to you? Try the [US AI law checker](/tools/us-ai-law-checker/).
 
-- **Colorado:** the original 2024 Colorado AI Act was repealed and replaced in 2026 by a narrower automated decision-making law, reported to take effect on 1 January 2027. The state attorney general adopted implementing rules on 19 November 2026, but their effective date depends on publication, so verify the current status before you act.
+- **Colorado:** the original 2024 Colorado AI Act was repealed and replaced in 2026 by a narrower automated decision-making law, reported to take effect on 1 January 2027. The state attorney general adopted implementing rules on 19 November 2026, scheduled to take effect on 14 January 2027, so verify the current status before you act.
 - **California:** several AI-related laws and privacy-agency rules apply, including rules on automated decision-making technology and transparency duties for large frontier AI developers.
 - **Texas:** the Texas Responsible AI Governance Act took effect on 1 January 2026.
 - **New York City:** Local Law 144 requires bias audits and notices for automated employment decision tools.

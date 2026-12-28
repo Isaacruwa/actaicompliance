@@ -3,14 +3,14 @@ title: US state AI laws in 2026: list and what starts in 2027
 slug: us-state-ai-laws
 region: United States
 date: 2026-10-18
-updated: 2026-12-03
+updated: 2026-12-28
 description: Which US state AI laws apply in 2026 and which start on 1 January 2027, from Colorado and Texas to California and New York, with dates, who is covered and what to do first.
 ---
 There is still no single US federal AI law, so the rules that bite are mostly state laws. They differ on who is covered, what counts as AI, and when they start. This guide groups the main ones by what they regulate and shows the dates that matter. It is general information, not legal advice.
 
 ## New AI laws that start on 1 January 2027
 Several state rules begin on the same day. If you only have time for one section, read this one.
-- **Colorado automated decision-making law (SB 26-189):** applies to consequential decisions made on or after 1 January 2027. The attorney general adopted the implementing rules on 19 November 2026, but they are not yet in force.
+- **Colorado automated decision-making law (SB 26-189):** applies to consequential decisions made on or after 1 January 2027. The attorney general adopted the implementing rules on 19 November 2026, and they are scheduled to take effect on 14 January 2027.
 - **Colorado Chatbot Safety Act (HB 26-1263):** signed on 29 May 2026 and starts on 1 January 2027. It covers public chatbots, with protections for minors.
 - **California automated decision-making rules (CCPA):** compliance date of 1 January 2027, with risk-assessment duties phasing in through 2027.
 - **New York RAISE Act:** starts on 1 January 2027 for developers of very large frontier models.
